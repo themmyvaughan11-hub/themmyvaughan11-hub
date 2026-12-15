@@ -31,9 +31,10 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://vercel.app/api?username=themmyvaughan11-hub&show_icons=true&theme=tokyonight&hide_border=true" alt="Bryan's GitHub Stats" height="165" />
-  <img src="https://vercel.app/api/top-langs/?username=themmyvaughan11-hub&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://demolab.com/?user=themmyvaughan11-hub&theme=tokyonight&hide_border=true
+" alt="Bryan's GitHub Streak" height="165" />
 </p>
+
 
 ---
 
