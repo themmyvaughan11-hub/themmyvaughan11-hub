@@ -1,3 +1,4 @@
+<img width="553" height="308" alt="Neon Cyberpunk Developer Banner Animation" src="https://github.com/user-attachments/assets/248e6482-557f-4d26-87f0-f8c2e40c1ea6" />
 ## Hi there 👋
 
 <!--
