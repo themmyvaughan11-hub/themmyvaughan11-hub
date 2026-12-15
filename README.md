@@ -1,5 +1,7 @@
 <img width="969" height="400" alt="tile-wave-banner" src="https://github.com/user-attachments/assets/4826afdf-f9c8-44bd-acb1-a7ea55e96ae1" />
-# HI, I'M BRYAN VAUGHAN
+
+
+### HI, I'M BRYAN VAUGHAN
 ---
 
 **Aspiring AI Engineer** | **Backend & Algorithms Developer** | **Student at @01-edu**
