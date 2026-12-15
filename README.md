@@ -45,6 +45,3 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 
 ---
 *Open to open-source collaborations, backend issues, and AI engineering opportunities.*
-
----
-*Open to open-source collaborations, backend issues, and AI engineering opportunities.*
