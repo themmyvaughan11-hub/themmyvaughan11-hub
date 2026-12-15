@@ -22,6 +22,7 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 ![Streamlit](https://shields.io)
 ![Google Gemini](https://shields.io)
 
+
 **Core Focus**
 `Backend Engineering` • `REST APIs` • `Data Structures & Algorithms` • `AI Integration`
 
