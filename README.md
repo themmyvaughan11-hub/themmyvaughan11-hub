@@ -1,7 +1,7 @@
 <img width="969" height="400" alt="tile-wave-banner" src="https://github.com/user-attachments/assets/4826afdf-f9c8-44bd-acb1-a7ea55e96ae1" />
 
 
-### HI, I'M BRYAN VAUGHAN
+# HI, I'M BRYAN VAUGHAN
 ---
 
 **Aspiring AI Engineer** | **Backend & Algorithms Developer** | **Student at @01-edu**
@@ -12,26 +12,18 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 
 ### 🛠️ Tech Stack & Tools
 
-**Languages**
-![Python](https://shields.io)
-![Go](https://shields.io)
-![JavaScript](https://shields.io)
-
-**Frameworks & Libraries**
-![FastAPI](https://shields.io)
-![Streamlit](https://shields.io)
-![Google Gemini](https://shields.io)
-
+[![My Skills](https://skillicons.dev/icons?i=py,go,js,fastapi,docker,git,github,vscode,linux
+)](https://skillicons.dev)
 
 **Core Focus**
-`Backend Engineering` • `REST APIs` • `Data Structures & Algorithms` • `AI Integration`
+`Backend Engineering` • `REST APIs` • `Data Structures & Algorithms` • `AI Integration` • `FastAPI` • `Streamlit` • `Google Gemini`
 
 ---
 
 ### 🚀 Featured Projects
 
-* **[Bhichat](https://github.com)** — A conversational AI chatbot built with **Python** and **Google Gemini (`google-genai`)**, engineered with a strong focus on secure handling and sanitization of user inputs.
-* **[piscine-goo](https://github.com)** — A collection of low-level exercises, algorithms, and system programming challenges implemented in **Go**.
+* **[Bhichat](https://github.com/themmyvaughan11-hub/Bhichat)** — A conversational AI chatbot built with **Python** and **Google Gemini (`google-genai`)**, engineered with a strong focus on secure handling and sanitization of user inputs.
+* **[piscine-goo](https://github.com/themmyvaughan11-hub/piscine-goo)** — A collection of low-level exercises, algorithms, and system programming challenges implemented in **Go**.
 * *Upcoming AI & API Projects* — Currently developing interactive data and AI web apps powered by **FastAPI** and **Streamlit**.
 
 ---
@@ -39,8 +31,8 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 ### 📊 GitHub Stats
 
 <p align="left">
-  <img src="https://vercel.app" alt="Bryan's GitHub Stats" height="165" />
-  <img src="https://vercel.app" alt="Top Languages" height="165" />
+  <img src="https://vercel.app/api?username=themmyvaughan11-hub&show_icons=true&theme=tokyonight&hide_border=true" alt="Bryan's GitHub Stats" height="165" />
+  <img src="https://vercel.app/api/top-langs/?username=themmyvaughan11-hub&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ---
