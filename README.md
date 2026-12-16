@@ -18,6 +18,7 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 ### 👨‍💻 Developer & Member @NVIDIA
 
 <img width="900" height="390" alt="NVIDIA Membership card " src="https://github.com/user-attachments/assets/ced32196-a323-4a3f-9da4-9cb56a2d1333" />
+
 **A developer and member with Nvidia**
 
 **Core Focus**
