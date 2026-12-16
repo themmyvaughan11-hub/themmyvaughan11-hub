@@ -21,6 +21,9 @@ I build scalable backend systems, AI-powered tools, and efficient algorithms usi
 
 **A developer and member with Nvidia**
 
+<img width="900" height="300" alt="Nvidia developer " src="https://github.com/user-attachments/assets/a95505b6-90ef-4cb4-833c-f3135d03dff5" />
+
+
 **Core Focus**
 `Backend Engineering` • `REST APIs` • `Data Structures & Algorithms` • `AI Integration` • `FastAPI` • `Streamlit` • `Google Gemini`
 
